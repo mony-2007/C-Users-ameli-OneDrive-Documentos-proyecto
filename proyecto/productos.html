@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ropa ochentera</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- MENÚ (igual en todas las páginas) -->
+    <nav>
+        <div class="logo">BLACK-SHOP</div>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="estilo.html">Estilo</a></li>
+            <li><a href="iconos.html">Iconos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="carrito.html">🛒 Carrito</a></li>
+        </ul>
+    </nav>
+
+
+    <main>
+        <section class="productos">
+            <h1>Nuestros Productos</h1>
+
+            <div class="filtros">
+                <button onclick="filtrar('todos')">Todos</button>
+                <button onclick="filtrar('chamarras')">Chamarras</button>
+                <button onclick="filtrar('camisetas')">Camisetas</button>
+                <button onclick="filtrar('accesorios')">Accesorios</button>
+            </div>
+
+            <div class="productos-grid" id="productos-lista">
+
+                <!-- CHAMARRAS -->
+                <div class="producto" data-categoria="chamarras">
+                    <img src="imagenes/productos/chamarra1.jpg" alt="Chamarra biker">
+                    <h3>Chamarra Biker Classic</h3>
+                    <p class="precio">$899</p>
+                    <button class="boton-agregar"
+                        onclick="agregarCarrito('Chamarra Biker Classic', 899)">Agregar</button>
+                </div>
+
+                <div class="producto" data-categoria="chamarras">
+                    <img src="imagenes/productos/chamarra2.jpg" alt="Chamarra con tachuelas">
+                    <h3>Chamarra Studded</h3>
+                    <p class="precio">$1099</p>
+                    <button class="boton-agregar" onclick="agregarCarrito('Chamarra Studded', 1099)">Agregar</button>
+                </div>
+
+                <div class="producto" data-categoria="chamarras">
+                    <img src="imagenes/productos/chamarra3.jpg" alt="Chamarra vintage">
+                    <h3>Chamarra Vintage Rebel</h3>
+                    <p class="precio">$949</p>
+                    <button class="boton-agregar"
+                        onclick="agregarCarrito('Chamarra Vintage Rebel', 949)">Agregar</button>
+                </div>
+
+                <!-- CAMISETAS -->
+                <div class="producto" data-categoria="camisetas">
+                    <img src="imagenes/productos/camiseta1.jpg" alt="Camiseta negra">
+                    <h3>Camiseta Rock Básica</h3>
+                    <p class="precio">$399</p>
+                    <button class="boton-agregar" onclick="agregarCarrito('Camiseta Rock Básica', 399)">Agregar</button>
+                </div>
+
+                <div class="producto" data-categoria="camisetas">
+                    <img src="imagenes/productos/camiseta2.jpg" alt="Camiseta de banda">
+                    <h3>Band Tee Vintage</h3>
+                    <p class="precio">$449</p>
+                    <button class="boton-agregar" onclick="agregarCarrito('Band Tee Vintage', 449)">Agregar</button>
+                </div>
+
+                <div class="producto" data-categoria="camisetas">
+                    <img src="imagenes/productos/camiseta3.jpg" alt="Camiseta rasgada">
+                    <h3>Camiseta Destroyed</h3>
+                    <p class="precio">$499</p>
+                    <button class="boton-agregar" onclick="agregarCarrito('Camiseta Destroyed', 499)">Agregar</button>
+                </div>
+
+                <!-- ACCESORIOS -->
+                <div class="producto" data-categoria="accesorios">
+                    <img src="imagenes/productos/accesorio1.jpg" alt="Collar cadena">
+                    <h3>Collar Cadena Metal</h3>
+                    <p class="precio">$299</p>
+                    <button class="boton-agregar" onclick="agregarCarrito('Collar Cadena Metal', 299)">Agregar</button>
+                </div>
+
+                <div class="producto" data-categoria="accesorios">
+                    <img src="imagenes/productos/accesorio2.jpg" alt="Anillos">
+                    <h3>Set de Anillos Silver</h3>
+                    <p class="precio">$249</p>
+                    <button class="boton-agregar"
+                        onclick="agregarCarrito('Set de Anillos Silver', 249)">Agregar</button>
+                </div>
+
+                <div class="producto" data-categoria="accesorios">
+                    <img src="imagenes/productos/accesorio3.jpg" alt="Pulsera">
+                    <h3>Pulsera Tachuelas</h3>
+                    <p class="precio">$199</p>
+                    <button class="boton-agregar" onclick="agregarCarrito('Pulsera Tachuelas', 199)">Agregar</button>
+                </div>
+
+                <div class="producto" data-categoria="accesorios">
+                    <img src="imagenes/productos/botas1.jpg" alt="Botas">
+                    <h3>Botas Biker Negras</h3>
+                    <p class="precio">$1299</p>
+                    <button class="boton-agregar" onclick="agregarCarrito('Botas Biker Negras', 1299)">Agregar</button>
+                </div>
+
+                <div class="producto" data-categoria="accesorios">
+                    <img src="imagenes/productos/accesorio4.jpg" alt="Cinturón">
+                    <h3>Cinturón Studded</h3>
+                    <p class="precio">$349</p>
+                    <button class="boton-agregar" onclick="agregarCarrito('Cinturón Studded', 349)">Agregar</button>
+                </div>
+
+                <div class="producto" data-categoria="camisetas">
+                    <img src="imagenes/productos/camiseta4.jpg" alt="Camiseta gráfica">
+                    <h3>Camiseta Gráfica 80s</h3>
+                    <p class="precio">$429</p>
+                    <button class="boton-agregar" onclick="agregarCarrito('Camiseta Gráfica 80s', 429)">Agregar</button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ropa ochentera :3- Todos los derechos reservados</p>
+        <div class="redes">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
